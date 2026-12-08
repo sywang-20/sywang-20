@@ -15,6 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- I'm Sunyu Wang, a PhD student at HKU.
+- I'm Sunyu Wang, a Postdoctoral Research Fellow at HKU.
 - I'm interested in spatial optimization.
 - How to reach me: sywang410@163.com, sywang410@gmail.com, sywang33@connect.hku.hk.
